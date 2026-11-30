@@ -1,0 +1,13 @@
+{
+  "version": "V3",
+  "date": "2026-11-30",
+  "notes": [
+    "Major update: Python version with CoolProp 7.2.0 embedded, English UI, dark / light theme",
+    "Excel-like sheets: many cases at once, paste / copy with Excel, fill down, undo, no row limit",
+    "Thermal Properties tab: refrigerants, water, dry air, coolant MEG 50 % (conductivity, viscosity, critical point)",
+    "P-h Diagram tab: the P-h Diagram Plotter of the 1D HEX Simulator",
+    "Humid air: ACMH / SCMH / kg/s flow, absolute humidity input, enthalpy, sensible / latent heat",
+    "Dry air: STD / ACT velocity, ACMH / SCMH, enthalpy",
+    "Log-in with the 1D HEX authentication code; Ctrl + mouse wheel zoom"
+  ]
+}
