@@ -1,7 +1,7 @@
 {
-  "version": "1.4",
-  "date": "2026-11-24",
+  "version": "1.5",
+  "date": "2026-11-30",
   "notes":[
-  "Case Hide & Show 기능추가"
+  "RAD 공기측 Chang&Wang 조정계수 j_Fp (Fp/Lp) 지수항 도입을 통한, FPDM 2종 코어 캘리브레이션 강화"
   ]
 }
